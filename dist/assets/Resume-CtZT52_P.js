@@ -1,0 +1,1 @@
+import{j as e}from"./index-BJii-Pgn.js";function a(){return e.jsxs("div",{className:"container text-center",children:[e.jsx("h2",{className:"mb-4",children:"Resume"}),e.jsx("p",{className:"mb-3",children:"Download my resume as PDF."}),e.jsx("a",{className:"btn btn-success",href:"Resume Templates.pdf",download:!0,children:"Download Resume"})]})}export{a as default};
